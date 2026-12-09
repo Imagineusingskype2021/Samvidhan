@@ -1,0 +1,6 @@
+{
+  "name": "Samvidhan",
+  "description": "Explore the Constitution of India with clean navigation of Parts, Articles, and Preamble. Practice with MCQ, SATA, and Fill-in-the-Blank quizzes with instant feedback, explanations, and score tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Open Book Base (Indian Constitution) -->
+    <!-- Spine and Left page -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M54,74 C46,70 34,70 26,73 L26,45 C34,42 46,42 54,46 Z" />
+    
+    <!-- Right page -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M54,74 C62,70 74,70 82,73 L82,45 C74,42 62,42 54,46 Z" />
+    
+    <!-- Book Cover Bottom Trim (Gold/Saffron) -->
+    <path
+        android:fillColor="#FF9933"
+        android:pathData="M25,73 L25,76 C33,73 46,73 54,77 C62,73 75,73 83,76 L83,73 C75,70 62,70 54,74 C46,70 33,70 25,73 Z" />
+    
+    <!-- Book Center Spine Line -->
+    <path
+        android:strokeColor="#CBD5E1"
+        android:strokeWidth="1.2"
+        android:pathData="M54,46 L54,75" />
+
+    <!-- Text Lines Left Page -->
+    <path
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M31,49 L49,49 M31,54 L49,54 M31,59 L49,59 M31,64 L44,64" />
+
+    <!-- Text Lines Right Page -->
+    <path
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M59,49 L77,49 M59,54 L77,54 M59,59 L77,59 M59,64 L72,64" />
+
+    <!-- Ashoka Chakra / Constitution Emblem Above Book -->
+    <!-- Outer Golden Ring -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M54,23 A11,11 0 1,0 54,45 A11,11 0 1,0 54,23 Z" />
+    
+    <path
+        android:fillColor="#1E3C72"
+        android:pathData="M54,25 A9,9 0 1,0 54,43 A9,9 0 1,0 54,25 Z" />
+
+    <!-- Chakra Central Hub -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M54,32 A2,2 0 1,0 54,36 A2,2 0 1,0 54,32 Z" />
+
+    <!-- Chakra Spokes -->
+    <path
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="1"
+        android:pathData="M54,26 L54,42 M46,34 L62,34 M48.3,28.3 L59.7,39.7 M48.3,39.7 L59.7,28.3" />
+    
+    <!-- Little pillar apex crown / stars -->
+    <path
+        android:fillColor="#FF9933"
+        android:pathData="M52,21 L54,18 L56,21 Z" />
+</vector>
